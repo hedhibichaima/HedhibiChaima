@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi 👋 I'm Chaima Hedhibi
 
-<!--
-**hedhibichaima/HedhibiChaima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student  
+💻 Interested in Software Development, Cloud Computing & Artificial Intelligence
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+### Programming Languages
+- Python
+- C
+
+### Web Development
+- HTML
+- CSS
+- Flask
+
+### Cloud & Tools
+- AWS Cloud
+- AWS EC2
+- Linux
+- PowerShell
+- Git & GitHub
+
+### Artificial Intelligence
+- Generative AI
+- LLM Applications
+- Machine Learning Basics
+
+---
+
+## ☁️ Currently Learning
+
+- AWS Cloud & Cloud Computing
+- Backend Development
+- AI Applications
+
+---
+
+## 🚀 Projects
+
+### AWS EC2 Management Simulator
+
+A Python project that simulates EC2 instance management and helps practice AWS concepts.
+
+**Technologies:**
+`Python` `AWS Concepts` `OOP`
+
+---
+
+## 🏆 Certifications & Achievements
+
+- 🧠 NVIDIA Certificate — Building LLM Applications
+- 💻 C Essentials 1 Certificate
+- 🚀 Hackathon Participant
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn: [Chaima Hedhibi](https://www.linkedin.com/in/chaima-hadhibi-a08a14402/)
+- 📧 Email: hadhibichaima@gmail.com
+
+---
+
+⭐ Always learning, building, and exploring new technologies.
