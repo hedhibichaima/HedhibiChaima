@@ -15,7 +15,11 @@
 - HTML
 - CSS
 - Flask
-
+- JavaScript
+- 
+### Database
+- SQL 
+  
 ### Cloud & Tools
 - AWS Cloud
 - AWS EC2
