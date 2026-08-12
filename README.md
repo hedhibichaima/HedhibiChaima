@@ -16,7 +16,7 @@
 - CSS
 - Flask
 - JavaScript
-- 
+  
 ### Database
 - SQL 
   
@@ -58,6 +58,7 @@ A Python project that simulates EC2 instance management and helps practice AWS c
 - 🧠 NVIDIA Certificate — Building LLM Applications
 - 💻 C Essentials 1 Certificate
 - 🚀 Hackathon Participant
+- 🐍☁️ Python with AWS Cloud Training — Certificate of Training
 
 ---
 
